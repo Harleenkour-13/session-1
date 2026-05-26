@@ -1,0 +1,6 @@
+
+Git is a version control system used to track changes in code.
+It helps developers manage projects and collaborate efficiently.
+
+GitHub is an online platform used to store Git repositories.
+It allows developers to share code, work together, and manage projects online.

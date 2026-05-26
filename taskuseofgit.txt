@@ -1,0 +1,8 @@
+# Use of Git
+
+Uses of Git:
+1. Tracks changes in source code
+2. Helps multiple developers work together
+3. Allows reverting to previous versions
+4. Helps manage project history
+5. Makes collaboration easier
